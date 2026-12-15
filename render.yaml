@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: patient-admission-app
+    runtime: docker
+    plan: starter          # persistent disks need a paid plan; free tier loses SQLite data on redeploy/restart
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
