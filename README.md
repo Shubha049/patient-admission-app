@@ -2,8 +2,8 @@
 
 Hospital staff can add, view, search, filter, edit, discharge and delete admitted patients.
 
-**Live link:** _add your deployed URL here_  
-**Repo:** _add your GitHub URL here_
+**Live link:**  https://patient-admission-app-87g1.onrender.com  
+**Repo:** https://github.com/Shubha049/patient-admission-app.
 
 ## Tech stack
 | Layer | Choice |
